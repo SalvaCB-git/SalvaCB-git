@@ -1,8 +1,8 @@
 <img src="assets/profile-banner.svg" width="100%" alt="Salvador Cascón Bertomeu. Computer Engineering graduate based in Cádiz, Spain." />
 
-I'm Salva. I finished my Computer Engineering degree at Universidad Loyola Andalucía in July 2026, including a semester at Florida International University in Miami. I like building software and experimenting with AI workflows. Lately, I've also been exploring cybersecurity.
+I'm Salva. I finished my Computer Engineering degree at Universidad Loyola Andalucía in July 2026, including a semester at Florida International University in Miami. I like building software and experimenting with AI workflows.
 
-During my internship at **Recurrent Energy**, I wrote Python tools to validate data from spreadsheets and worked on Airflow pipelines that pulled data from solar plant APIs. I also worked with MySQL asset hierarchies and helped prepare operational reports. My earlier internship at **ARTECSOLUTIONS** involved automating database tasks with VBA, Access and T-SQL.
+During my internship at **Recurrent Energy**, I wrote Python tools to validate data from spreadsheets and worked on Airflow pipelines that pulled data from solar plant APIs. I also worked with MySQL asset hierarchies and helped prepare operational reports. My earlier internship at **AERTEC Solutions** involved automating database tasks with VBA, Access and T-SQL.
 
 ### My final-year project
 
@@ -10,4 +10,6 @@ During my internship at **Recurrent Energy**, I wrote Python tools to validate d
 
 Built with Python, Scrapy, Flask, SQLite and Docker. There is a [read-only demo](https://scraper.143.47.55.55.sslip.io/demo), and the repository includes the evaluation and instructions for reproducing it.
 
-I'm based in Cádiz and looking for a graduate or junior role in software or cybersecurity. I'm available now and would like to work abroad. I have Spanish citizenship and a Cambridge C1 English certificate.
+The rest of my projects are on my website, [salvacb-git.github.io](https://salvacb-git.github.io/).
+
+I'm based in Cádiz and looking for a graduate or junior role in software or AI. I'm available now and would like to work abroad. I have Spanish citizenship and a Cambridge C1 English certificate.
